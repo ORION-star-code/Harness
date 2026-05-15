@@ -1,0 +1,4 @@
+interface:
+  display_name: "Harness Project Bootstrap"
+  short_description: "Create agent-ready project harnesses."
+  default_prompt: "Use $harness-project-bootstrap to create an initial project scaffold with harness documents and validation commands."
